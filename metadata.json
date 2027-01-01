@@ -1,0 +1,6 @@
+{
+  "name": "Kage Pursuit",
+  "description": "A moonlit side-view shinobi rooftop parkour chase game with katana combat, shurikens, and ladder climbing across rain-slicked city rooftops.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
